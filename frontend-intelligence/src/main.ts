@@ -1,3 +1,8 @@
 import './style.scss'
+import { initAiForm } from './utils/initAiForm';
 
-// document.querySelector<HTMLDivElement>('#app')!.innerHTML =
+document.getElementById("aiForm")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    initAiForm();
+})
